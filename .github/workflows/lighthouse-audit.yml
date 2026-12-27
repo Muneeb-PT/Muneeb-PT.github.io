@@ -17,6 +17,9 @@ jobs:
     name: Audit deployed portfolio
     runs-on: ubuntu-latest
     steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
       - name: Run Lighthouse against GitHub Pages
         uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # v12
         with:
