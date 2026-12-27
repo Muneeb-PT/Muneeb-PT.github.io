@@ -932,7 +932,7 @@ footer a {
    REVEAL ANIMATION
    ========================================================= */
 
-.reveal {
+.skssf-reveal {
     opacity: 0;
 
     transform: translateY(25px);
@@ -942,7 +942,7 @@ footer a {
         transform .8s ease;
 }
 
-.reveal.visible {
+.skssf-reveal.visible {
     opacity: 1;
 
     transform: translateY(0);
