@@ -139,7 +139,7 @@ export default function SKSSF() {
     const root = rootRef.current;
     if (!root) return;
 
-    const revealEls = root.querySelectorAll(".reveal");
+    const revealEls = root.querySelectorAll(".skssf-reveal");
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -224,7 +224,7 @@ export default function SKSSF() {
       </header>
 
       <main>
-        <section className="section reveal" id="story">
+        <section className="section skssf-reveal" id="story">
           <div className="section-label">01 · THE STORY</div>
           <h2 className="section-title">More than a position.</h2>
           <p className="section-intro">
@@ -263,7 +263,7 @@ export default function SKSSF() {
           </div>
         </section>
 
-        <section className="section reveal" id="impact">
+        <section className="section skssf-reveal" id="impact">
           <div className="section-label">02 · IMPACT</div>
           <h2 className="section-title">What the work became.</h2>
           <p className="section-intro">
@@ -293,7 +293,7 @@ export default function SKSSF() {
           </div>
         </section>
 
-        <section className="fund-section reveal">
+        <section className="fund-section skssf-reveal">
           <div className="fund-card">
             <div className="fund-top">
               <div>
@@ -313,7 +313,7 @@ export default function SKSSF() {
           </div>
         </section>
 
-        <section className="section reveal" id="timeline">
+        <section className="section skssf-reveal" id="timeline">
           <div className="section-label">03 · JOURNEY</div>
           <h2 className="section-title">A journey of responsibility.</h2>
           <div className="timeline">
@@ -328,7 +328,7 @@ export default function SKSSF() {
           </div>
         </section>
 
-        <section className="section reveal" id="values">
+        <section className="section skssf-reveal" id="values">
           <div className="section-label">04 · WHAT I LEARNED</div>
           <h2 className="section-title">Skills built through service.</h2>
           <p className="section-intro">
@@ -358,7 +358,7 @@ export default function SKSSF() {
           </div>
         </section>
 
-        <section className="signature reveal">
+        <section className="signature skssf-reveal">
           <div className="signature-name">Muneeb PT</div>
           <p>A student · A volunteer · A learner · A leader</p>
         </section>
