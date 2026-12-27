@@ -8,11 +8,11 @@ import "../resume-print.css";
 import { usePageMeta } from "../hooks/usePageMeta";
 
 const selectedProjects = projects.filter((project) =>
-  ["hospital-management-system", "autodoc-ai", "weather-app"].includes(project.slug),
+  ["hospital-management-system", "autodoc-ai", "weather-app", "freecodecamp-learning-archive"].includes(project.slug),
 );
 
 export default function Resume() {
-  usePageMeta("Résumé — Mohammed Muneeb PT", "Print-ready résumé of Mohammed Muneeb PT, B.Tech CSE student at KMEA Engineering College.");
+  usePageMeta("Résumé — Mohammed Muneeb PT", "Résumé of Mohammed Muneeb PT, B.Tech Computer Science and Engineering student at KMEA Engineering College.");
 
   return (
     <main className="resume-page mx-auto my-8 w-full max-w-[850px] px-6 py-8 sm:px-10 print:my-0 print:px-0 print:py-0">
@@ -26,9 +26,9 @@ export default function Resume() {
       </div>
 
       <header className="resume-header border-b-2 pb-5">
-        <p className="resume-kicker">Software Engineering · AI/ML Foundations</p>
+        <p className="resume-kicker">Software Engineering · Applied AI · Cybersecurity Foundations</p>
         <h1 className="mt-2 text-4xl font-semibold tracking-tight">{profile.name}</h1>
-        <p className="mt-2 text-base">{profile.role} · {profile.location}</p>
+        <p className="mt-2 text-base">{profile.role} · {profile.institution} · {profile.location}</p>
         <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
           <a href={`mailto:${profile.email}`}>{profile.email}</a>
           {social.filter((item) => ["GitHub", "LinkedIn"].includes(item.label)).map((item) => (
@@ -87,8 +87,8 @@ export default function Resume() {
       </section>
 
       <section className="resume-section">
-        <h2>Leadership & Activities</h2>
-        {timeline.slice(0, 3).map((entry) => (
+        <h2>Internship & Leadership</h2>
+        {timeline.slice(0, 4).map((entry) => (
           <article key={entry.hash} className="resume-item">
             <div className="resume-row">
               <strong>{entry.title}</strong>
@@ -111,7 +111,7 @@ export default function Resume() {
 
       <footer className="resume-footer">
         <span>Portfolio: muneeb-pt.github.io</span>
-        <span>Prepared from the public portfolio record · Updated November 2026</span>
+        <span>Updated December 2026</span>
       </footer>
       <div className="no-print mt-5 text-xs text-text-dim">
         <ExternalLink size={12} className="mr-1 inline" /> Use “Save as PDF” in your browser print dialog. Review the generated document before sharing.
