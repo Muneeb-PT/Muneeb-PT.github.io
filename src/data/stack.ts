@@ -6,33 +6,33 @@ export interface StackGroup {
 export const stackGroups: readonly StackGroup[] = [
   {
     title: "Programming languages",
-    items: ["C++", "Python", "C", "Java (actively learning)", "SQL"],
+    items: ["C", "C++", "Java", "Python", "JavaScript", "SQL"],
   },
   {
-    title: "Web development",
-    items: ["HTML5", "CSS3", "JavaScript", "React"],
+    title: "Frontend development",
+    items: ["HTML5", "CSS3", "React", "Responsive design"],
   },
   {
-    title: "Backend & AI project technologies",
-    items: ["FastAPI", "LangChain", "Celery", "Redis"],
+    title: "Backend & project technologies",
+    items: ["JavaFX", "JDBC", "MySQL", "FastAPI", "LangChain", "Celery", "Redis"],
   },
   {
     title: "Tools & platforms",
-    items: ["Git", "GitHub", "MySQL", "VS Code"],
+    items: ["Git", "GitHub", "VS Code", "GitHub Actions"],
   },
   {
-    title: "Foundations I'm developing",
-    items: ["Data Structures & Algorithms", "OOP", "Machine Learning fundamentals", "Prompt engineering"],
+    title: "Foundations in progress",
+    items: ["Data Structures & Algorithms", "Object-Oriented Programming", "Machine Learning fundamentals", "Cybersecurity fundamentals"],
   },
 ];
 
 export const glanceStack = [
-  "Python",
-  "C++",
   "Java",
+  "Python",
+  "C / C++",
+  "HTML & CSS",
   "JavaScript",
   "React",
-  "FastAPI",
   "MySQL",
   "Git & GitHub",
 ];

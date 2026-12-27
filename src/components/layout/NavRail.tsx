@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { NavLink } from "react-router-dom";
 import {
-  Home, FolderGit2, GitCommitVertical, Users, Landmark, Sparkle, Mail, Menu, X,
+  Home, FolderGit2, GitCommitVertical, Users, Landmark, Sparkle, Mail, Menu, X, Code2,
 } from "lucide-react";
 import { SiGithub, SiInstagram, SiFacebook } from "@icons-pack/react-simple-icons";
 import { profile, social } from "../../data/profile";
@@ -24,6 +24,7 @@ const socialIcons: Record<string, (props: { size?: number }) => ReactNode> = {
   github: (p) => <SiGithub size={p.size} color="currentColor" />,
   linkedin: (p) => <LinkedInGlyph size={p.size} />,
   tinkerhub: (p) => <Sparkle size={p.size} strokeWidth={2} />,
+  freecodecamp: (p) => <Code2 size={p.size} strokeWidth={2} />,
   instagram: (p) => <SiInstagram size={p.size} color="currentColor" />,
   facebook: (p) => <SiFacebook size={p.size} color="currentColor" />,
 };

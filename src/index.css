@@ -174,3 +174,35 @@ button:active, a:active { transition-duration: .08s; }
 @media (prefers-reduced-motion: reduce) {
   .project-card.pointer-tilt:hover, .leadership-card.pointer-tilt:hover { transform: none; }
 }
+
+
+.hero-portrait-wrap { position: relative; }
+.hero-portrait-frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--bg-raised);
+  box-shadow: 0 24px 70px rgba(0,0,0,.18);
+}
+.hero-portrait-frame::after {
+  content: "";
+  position: absolute;
+  inset: 55% 0 0;
+  pointer-events: none;
+  background: linear-gradient(to bottom, transparent, rgba(8,10,12,.28));
+}
+.hero-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+}
+@media (max-width: 1023px) {
+  .hero-portrait-wrap { max-width: 330px; }
+}
+@media (max-width: 640px) {
+  .hero-portrait-wrap { max-width: 280px; }
+  .hero-bottom-line { margin-top: 3rem; }
+}
