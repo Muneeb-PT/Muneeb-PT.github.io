@@ -27,7 +27,8 @@ jobs:
           node-version: 20
           cache: npm
 
-      - run: npm ci
+      # Dependencies are installed without executing third-party lifecycle scripts.
+      - run: npm ci --ignore-scripts
       - run: npm run lint
       - run: npm run build
 
