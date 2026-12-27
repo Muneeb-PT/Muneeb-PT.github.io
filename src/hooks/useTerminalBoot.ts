@@ -62,7 +62,20 @@ export function useTerminalBoot(lines: readonly Line[], reduced: boolean) {
       if (!cancelled) setDone(true);
     }
 
-    run();
+    // Handle unexpected failures and satisfy the no-floating-promises rule.
+    void run().catch(() => {
+      if (cancelled) return;
+      setRendered(
+        lines.map((line) => ({
+          cmd: line.cmd,
+          out: line.out,
+          cmdDone: true,
+          outDone: true,
+        })),
+      );
+      setDone(true);
+    });
+
     return () => {
       cancelled = true;
     };
@@ -83,5 +96,5 @@ function patch(
 }
 
 function sleep(ms: number) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
+  return new Promise<void>((resolve) => setTimeout(resolve, ms));
 }
